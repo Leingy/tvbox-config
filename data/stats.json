@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-28T03:00:09.096Z",
+  "updatedAt": "2026-11-29T01:45:06.180Z",
   "upstreamSites": 549,
-  "removed": 10,
-  "kept": 539,
+  "removed": 13,
+  "kept": 536,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -30,9 +30,24 @@
       "reason": "fetch failed"
     },
     {
-      "key": "laoliubei_MV_vod",
-      "name": "🎹┃MTV┃合集",
-      "reason": "timeout"
+      "key": "AQY",
+      "name": "爱奇艺",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "YK",
+      "name": "优酷视频",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "TX",
+      "name": "腾讯视频",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "MG",
+      "name": "芒果TV",
+      "reason": "fetch failed"
     },
     {
       "key": "小胡",
