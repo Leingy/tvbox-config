@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T02:19:07.936Z",
+  "updatedAt": "2026-12-01T09:39:44.003Z",
   "upstreamSites": 549,
-  "removed": 11,
-  "kept": 538,
+  "removed": 9,
+  "kept": 540,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -27,16 +27,6 @@
     {
       "key": "可可资源",
       "name": "⛱┃可可┃采集",
-      "reason": "fetch failed"
-    },
-    {
-      "key": "MV_vod",
-      "name": "🎶明星┃MV",
-      "reason": "timeout"
-    },
-    {
-      "key": "TX",
-      "name": "腾讯视频",
       "reason": "fetch failed"
     },
     {
