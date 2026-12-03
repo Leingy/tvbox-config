@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T16:30:28.436Z",
-  "upstreamSites": 549,
-  "removed": 10,
-  "kept": 539,
+  "updatedAt": "2026-12-03T20:48:02.956Z",
+  "upstreamSites": 552,
+  "removed": 9,
+  "kept": 543,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -12,11 +12,6 @@
     {
       "key": "49zy",
       "name": "🦁┃四九┃资源",
-      "reason": "fetch failed"
-    },
-    {
-      "key": "feisu",
-      "name": "🛰️飞速┃采集",
       "reason": "fetch failed"
     },
     {
@@ -30,8 +25,8 @@
       "reason": "fetch failed"
     },
     {
-      "key": "MV_vod",
-      "name": "🎶明星┃MV",
+      "key": "laoliubei_MV_vod",
+      "name": "🎹┃MTV┃合集",
       "reason": "timeout"
     },
     {
