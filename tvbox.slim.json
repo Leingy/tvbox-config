@@ -4017,6 +4017,15 @@
       "ext": "./libs/hccx/女团.json"
     },
     {
+      "key": "laoliubei_MV_vod",
+      "name": "🎹┃MTV┃合集",
+      "type": 1,
+      "api": "https://mv.wogg.link/mv/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "csp_Bili_MTV",
       "name": "🅱️┃歌曲┃演唱",
       "type": 3,

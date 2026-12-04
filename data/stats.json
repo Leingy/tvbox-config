@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T20:48:02.956Z",
+  "updatedAt": "2026-12-04T10:28:42.460Z",
   "upstreamSites": 552,
-  "removed": 9,
-  "kept": 543,
+  "removed": 8,
+  "kept": 544,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -23,11 +23,6 @@
       "key": "可可资源",
       "name": "⛱┃可可┃采集",
       "reason": "fetch failed"
-    },
-    {
-      "key": "laoliubei_MV_vod",
-      "name": "🎹┃MTV┃合集",
-      "reason": "timeout"
     },
     {
       "key": "小胡",
