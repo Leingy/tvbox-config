@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T01:58:05.179Z",
+  "updatedAt": "2026-12-07T02:10:01.939Z",
   "upstreamSites": 552,
-  "removed": 8,
-  "kept": 544,
+  "removed": 9,
+  "kept": 543,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -12,6 +12,11 @@
     {
       "key": "49zy",
       "name": "🦁┃四九┃资源",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "feisu",
+      "name": "🛰️飞速┃采集",
       "reason": "fetch failed"
     },
     {
