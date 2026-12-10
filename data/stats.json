@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T05:12:56.898Z",
+  "updatedAt": "2026-12-10T09:07:25.413Z",
   "upstreamSites": 551,
-  "removed": 9,
-  "kept": 542,
+  "removed": 11,
+  "kept": 540,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -28,6 +28,16 @@
       "key": "可可资源",
       "name": "⛱┃可可┃采集",
       "reason": "fetch failed"
+    },
+    {
+      "key": "百度",
+      "name": "🎏百度┃采集",
+      "reason": "timeout"
+    },
+    {
+      "key": "xiaoma_百度",
+      "name": "百度",
+      "reason": "timeout"
     },
     {
       "key": "小胡",
