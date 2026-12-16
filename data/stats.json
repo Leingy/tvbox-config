@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T15:10:47.704Z",
-  "upstreamSites": 551,
-  "removed": 9,
+  "updatedAt": "2026-12-16T09:22:57.265Z",
+  "upstreamSites": 554,
+  "removed": 12,
   "kept": 542,
   "removedList": [
     {
@@ -27,6 +27,21 @@
     {
       "key": "可可资源",
       "name": "⛱┃可可┃采集",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "AQY",
+      "name": "爱奇艺",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "YK",
+      "name": "优酷视频",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "TX",
+      "name": "腾讯视频",
       "reason": "fetch failed"
     },
     {
