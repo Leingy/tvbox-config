@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T01:39:53.380Z",
+  "updatedAt": "2026-12-17T23:59:37.643Z",
   "upstreamSites": 554,
-  "removed": 10,
-  "kept": 544,
+  "removed": 13,
+  "kept": 541,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -32,6 +32,21 @@
     {
       "key": "AQY",
       "name": "爱奇艺",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "YK",
+      "name": "优酷视频",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "TX",
+      "name": "腾讯视频",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "MG",
+      "name": "芒果TV",
       "reason": "fetch failed"
     },
     {
