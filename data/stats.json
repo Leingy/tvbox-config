@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T02:28:53.827Z",
+  "updatedAt": "2026-12-23T00:52:25.641Z",
   "upstreamSites": 555,
-  "removed": 22,
-  "kept": 533,
+  "removed": 8,
+  "kept": 547,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -15,84 +15,14 @@
       "reason": "fetch failed"
     },
     {
-      "key": "feisu",
-      "name": "🛰️飞速┃采集",
-      "reason": "timeout"
-    },
-    {
       "key": "奇虎资源",
       "name": "🐯┃奇虎┃采集",
-      "reason": "timeout"
+      "reason": "fetch failed"
     },
     {
       "key": "可可资源",
       "name": "⛱┃可可┃采集",
-      "reason": "timeout"
-    },
-    {
-      "key": "虎牙",
-      "name": "🐯虎牙采集",
-      "reason": "timeout"
-    },
-    {
-      "key": "火狐",
-      "name": "🦊火狐采集",
-      "reason": "timeout"
-    },
-    {
-      "key": "暴风采集",
-      "name": "🌪️暴风影音",
-      "reason": "timeout"
-    },
-    {
-      "key": "百度",
-      "name": "🎏百度┃采集",
-      "reason": "timeout"
-    },
-    {
-      "key": "MV_vod",
-      "name": "🎶明星┃MV",
-      "reason": "timeout"
-    },
-    {
-      "key": "laoliubei_MV_vod",
-      "name": "🎹┃MTV┃合集",
-      "reason": "timeout"
-    },
-    {
-      "key": "dbokutv_key",
-      "name": "🐼｜独播库",
-      "reason": "timeout"
-    },
-    {
-      "key": "电影天堂",
-      "name": "影视 | 电影天堂",
-      "reason": "timeout"
-    },
-    {
-      "key": "天涯采集",
-      "name": "影视 | 天涯",
-      "reason": "timeout"
-    },
-    {
-      "key": "量子",
-      "name": "影视 | 量子[直连]",
-      "reason": "timeout"
-    },
-    {
-      "key": "非凡",
-      "name": "影视 | 非凡[直连]",
-      "reason": "timeout"
-    },
-    {
-      "key": "极速资源",
-      "name": "影视 | 极速[直连]",
-      "reason": "timeout"
-    },
-    {
-      "key": "xiaoma_百度",
-      "name": "百度",
-      "reason": "timeout"
+      "reason": "fetch failed"
     },
     {
       "key": "小胡",
