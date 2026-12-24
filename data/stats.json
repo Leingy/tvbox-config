@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T00:52:25.641Z",
-  "upstreamSites": 555,
-  "removed": 8,
-  "kept": 547,
+  "updatedAt": "2026-12-24T01:00:02.159Z",
+  "upstreamSites": 556,
+  "removed": 12,
+  "kept": 544,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -22,6 +22,26 @@
     {
       "key": "可可资源",
       "name": "⛱┃可可┃采集",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "AQY",
+      "name": "爱奇艺",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "YK",
+      "name": "优酷视频",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "TX",
+      "name": "腾讯视频",
+      "reason": "fetch failed"
+    },
+    {
+      "key": "MG",
+      "name": "芒果TV",
       "reason": "fetch failed"
     },
     {
