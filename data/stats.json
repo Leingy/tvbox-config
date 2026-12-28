@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T00:13:56.130Z",
-  "upstreamSites": 556,
-  "removed": 9,
-  "kept": 547,
+  "updatedAt": "2026-12-28T00:24:12.910Z",
+  "upstreamSites": 624,
+  "removed": 8,
+  "kept": 616,
   "removedList": [
     {
       "key": "csp_小胡",
@@ -22,11 +22,6 @@
     {
       "key": "可可资源",
       "name": "⛱┃可可┃采集",
-      "reason": "fetch failed"
-    },
-    {
-      "key": "AQY",
-      "name": "爱奇艺",
       "reason": "fetch failed"
     },
     {

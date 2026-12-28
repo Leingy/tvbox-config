@@ -27,7 +27,7 @@
   "key": "PanMarket",
   "name": "🐼┃网盘┃应用",
   "ok": false,
-  "ms": 1722,
+  "ms": 1730,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -44,7 +44,7 @@
   "key": "csp_FeiMaoUC",
   "name": "⚡┃闪电┃优汐",
   "ok": false,
-  "ms": 3098,
+  "ms": 1057,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -53,7 +53,7 @@
   "key": "csp_Duopan",
   "name": "🖍︎┃蜡笔┃影视",
   "ok": false,
-  "ms": 275,
+  "ms": 110,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -61,7 +61,7 @@
   "key": "潮流",
   "name": "🏜┃潮流┃APP",
   "ok": false,
-  "ms": 1362,
+  "ms": 659,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -69,7 +69,7 @@
   "key": "肥猫",
   "name": "🐼┃肥猫┃APP",
   "ok": false,
-  "ms": 1441,
+  "ms": 1263,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -78,7 +78,7 @@
   "key": "干饭",
   "name": "🍚┃干饭┃APP",
   "ok": false,
-  "ms": 2003,
+  "ms": 1422,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -87,7 +87,7 @@
   "key": "光盘",
   "name": "📀┃光盘┃APP",
   "ok": false,
-  "ms": 483,
+  "ms": 452,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -96,7 +96,7 @@
   "key": "行动",
   "name": "😌┃行动┃APP",
   "ok": false,
-  "ms": 2174,
+  "ms": 2179,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -114,7 +114,7 @@
   "key": "一碗",
   "name": "🥣┃一碗┃APP",
   "ok": false,
-  "ms": 2306,
+  "ms": 2181,
   "hits": 0,
   "status": 451,
   "reason": ""
@@ -147,7 +147,7 @@
   "key": "csp_Jpys",
   "name": "🥇️┃金牌┃影视",
   "ok": false,
-  "ms": 7304,
+  "ms": 5821,
   "hits": 0,
   "status": 521,
   "reason": ""
@@ -172,7 +172,7 @@
   "key": "荐片",
   "name": "🎬┃荐片┃影视",
   "ok": false,
-  "ms": 3021,
+  "ms": 2548,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -181,7 +181,7 @@
   "key": "csp_SaoHuo",
   "name": "🔥┃火火┃影视",
   "ok": false,
-  "ms": 2600,
+  "ms": 2286,
   "hits": 0,
   "status": 522,
   "reason": ""
@@ -198,7 +198,7 @@
   "key": "厂长",
   "name": "🏭┃厂长┃影视",
   "ok": false,
-  "ms": 3014,
+  "ms": 2674,
   "hits": 0,
   "status": 403,
   "reason": ""
@@ -215,7 +215,7 @@
   "key": "csp_Bili",
   "name": "🅱┃️哔哩┃合集",
   "ok": false,
-  "ms": 4313,
+  "ms": 3657,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -224,7 +224,7 @@
   "key": "csp_Dm84",
   "name": "🤣┃动漫┃巴士",
   "ok": false,
-  "ms": 4014,
+  "ms": 3577,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -233,7 +233,7 @@
   "key": "方舟",
   "name": "🐷┃方舟┃动漫",
   "ok": false,
-  "ms": 3240,
+  "ms": 2838,
   "hits": 0,
   "status": 521,
   "reason": ""
@@ -242,7 +242,7 @@
   "key": "番薯",
   "name": "🍠┃番薯┃动漫",
   "ok": false,
-  "ms": 3043,
+  "ms": 2662,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -258,7 +258,7 @@
   "key": "csp_Music",
   "name": "🎤世纪┃音乐",
   "ok": false,
-  "ms": 3607,
+  "ms": 3200,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -275,7 +275,7 @@
   "key": "MTV",
   "name": "🎧┃明星┃MV",
   "ok": false,
-  "ms": 4260,
+  "ms": 3689,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -308,7 +308,7 @@
   "key": "csp_PanSearch",
   "name": "🚃┃盘搜┃网盘",
   "ok": false,
-  "ms": 4,
+  "ms": 5,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -324,7 +324,7 @@
   "key": "csp_少儿",
   "name": "📚┃少儿┃教育",
   "ok": false,
-  "ms": 4237,
+  "ms": 3727,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -333,7 +333,7 @@
   "key": "csp_小学",
   "name": "📚┃小学┃课堂",
   "ok": false,
-  "ms": 4689,
+  "ms": 3684,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -342,7 +342,7 @@
   "key": "csp_初中",
   "name": "📚┃初中┃课堂",
   "ok": false,
-  "ms": 4692,
+  "ms": 3677,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -351,7 +351,7 @@
   "key": "csp_高中",
   "name": "📚┃高中┃课堂",
   "ok": false,
-  "ms": 4966,
+  "ms": 3679,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -376,7 +376,7 @@
   "key": "Doubanaaaa",
   "name": "🐮【更新日期:20261224】🐮",
   "ok": false,
-  "ms": 8001,
+  "ms": 8000,
   "hits": 0,
   "reason": "timeout"
  },
@@ -1056,7 +1056,7 @@
   "key": "bilibili",
   "name": " 🅱‍哔哩┃合集🅱‍",
   "ok": false,
-  "ms": 7137,
+  "ms": 5525,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1065,7 +1065,7 @@
   "key": "bilixiqu",
   "name": " 🅱‍哔哩┃戏曲🅱‍",
   "ok": false,
-  "ms": 7580,
+  "ms": 5582,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1074,7 +1074,7 @@
   "key": "biliych",
   "name": " 🅱‍哔哩┃歌曲🅱‍",
   "ok": false,
-  "ms": 5239,
+  "ms": 3698,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1083,7 +1083,7 @@
   "key": "少儿教育",
   "name": "📚少儿┃教育📚",
   "ok": false,
-  "ms": 7251,
+  "ms": 5274,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1092,7 +1092,7 @@
   "key": "小学课堂",
   "name": "📚小学┃课堂📚",
   "ok": false,
-  "ms": 6830,
+  "ms": 5156,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1101,7 +1101,7 @@
   "key": "初中课堂",
   "name": "📚初中┃课堂📚",
   "ok": false,
-  "ms": 6992,
+  "ms": 5240,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1110,7 +1110,7 @@
   "key": "高中教育",
   "name": "📚高中┃课堂📚",
   "ok": false,
-  "ms": 6713,
+  "ms": 4710,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1215,7 +1215,7 @@
   "key": "laoliubei_玩偶",
   "name": "👽玩偶哥哥┃4K弹幕",
   "ok": false,
-  "ms": 3839,
+  "ms": 2447,
   "hits": 0,
   "status": 403,
   "reason": ""
@@ -1328,7 +1328,7 @@
   "key": "zxzj",
   "name": "🍊┃在线┃外剧",
   "ok": false,
-  "ms": 4873,
+  "ms": 3448,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1353,7 +1353,7 @@
   "key": "laoliubei_厂长",
   "name": "📔┃厂长┃不卡",
   "ok": false,
-  "ms": 5681,
+  "ms": 4051,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1378,7 +1378,7 @@
   "key": "Auete",
   "name": "🏝┃Aue┃无广",
   "ok": false,
-  "ms": 3694,
+  "ms": 2506,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -1386,7 +1386,7 @@
   "key": "新6V",
   "name": "🧲┃新6V┃磁力",
   "ok": false,
-  "ms": 4557,
+  "ms": 3384,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1467,7 +1467,7 @@
   "key": "csp_AppRZ",
   "name": " 🕵┃忍者┃影视",
   "ok": false,
-  "ms": 3796,
+  "ms": 2651,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1524,7 +1524,7 @@
   "key": "laoliubei_csp_Duopan",
   "name": "🖍︎┃蜡笔┃云盘",
   "ok": false,
-  "ms": 3299,
+  "ms": 2045,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -1532,7 +1532,7 @@
   "key": "laoliubei_荐片",
   "name": "🎬┃荐片┃影视",
   "ok": false,
-  "ms": 3361,
+  "ms": 2135,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1733,7 +1733,7 @@
   "key": "P4_绿豆",
   "name": "🐼┃绿豆┃影视",
   "ok": false,
-  "ms": 2850,
+  "ms": 1703,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -1765,7 +1765,7 @@
   "key": "csp_MeiJu69",
   "name": "🗽┃六九┃美剧",
   "ok": false,
-  "ms": 2843,
+  "ms": 1745,
   "hits": 0,
   "status": 403,
   "reason": ""
@@ -1774,7 +1774,7 @@
   "key": "鑫鑫影视",
   "name": "🥇┃鑫鑫┃App",
   "ok": false,
-  "ms": 2866,
+  "ms": 1796,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -1782,7 +1782,7 @@
   "key": "csp_beijihu",
   "name": "🎪┃极狐┃App",
   "ok": false,
-  "ms": 2432,
+  "ms": 1712,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -1790,7 +1790,7 @@
   "key": "益达影视",
   "name": "🌝┃益达┃App",
   "ok": false,
-  "ms": 3263,
+  "ms": 2561,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -1799,7 +1799,7 @@
   "key": "yaya",
   "name": "💮┃鸭鸭┃App",
   "ok": false,
-  "ms": 2251,
+  "ms": 1779,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -1807,7 +1807,7 @@
   "key": "xgapp",
   "name": "🍉┃西瓜┃v3",
   "ok": false,
-  "ms": 1082,
+  "ms": 948,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -1815,7 +1815,7 @@
   "key": "骑骑影院",
   "name": "🚵┃骑骑┃v3",
   "ok": false,
-  "ms": 1127,
+  "ms": 1079,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2031,7 +2031,7 @@
   "key": "蚂蚁",
   "name": "🐜1080P┃蚂蚁",
   "ok": false,
-  "ms": 8000,
+  "ms": 7999,
   "hits": 0,
   "reason": "timeout"
  },
@@ -2039,7 +2039,7 @@
   "key": "即可",
   "name": "👋1080P┃即刻",
   "ok": false,
-  "ms": 1310,
+  "ms": 989,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -2048,7 +2048,7 @@
   "key": "csp_赞赞",
   "name": "👌┃赞赞┃切片",
   "ok": false,
-  "ms": 221,
+  "ms": 194,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2056,7 +2056,7 @@
   "key": "csp_加速",
   "name": "🐰┃加速┃APP",
   "ok": false,
-  "ms": 8000,
+  "ms": 7999,
   "hits": 0,
   "reason": "timeout"
  },
@@ -2064,7 +2064,7 @@
   "key": "csp_亮亮",
   "name": "💡┃亮亮┃APP",
   "ok": false,
-  "ms": 1436,
+  "ms": 873,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2120,7 +2120,7 @@
   "key": "csp_小胡",
   "name": "👒┃小胡┃资源┃",
   "ok": false,
-  "ms": 996,
+  "ms": 842,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2424,7 +2424,7 @@
   "key": "csp_SNzy",
   "name": "🐉┃索尼┃高清",
   "ok": false,
-  "ms": 1593,
+  "ms": 1037,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -2433,7 +2433,7 @@
   "key": "taopian",
   "name": "🕹️淘片┃采集",
   "ok": true,
-  "ms": 1875,
+  "ms": 1125,
   "hits": 2,
   "status": 200,
   "reason": ""
@@ -2441,17 +2441,17 @@
  {
   "key": "csp_非凡资源",
   "name": "🥗┃非凡┃资源",
-  "ok": false,
-  "ms": 2654,
-  "hits": 0,
-  "status": 403,
+  "ok": true,
+  "ms": 1676,
+  "hits": 8,
+  "status": 200,
   "reason": ""
  },
  {
   "key": "量子资源",
   "name": "🥑┃量子┃资源",
   "ok": true,
-  "ms": 2383,
+  "ms": 1544,
   "hits": 20,
   "status": 200,
   "reason": ""
@@ -2460,7 +2460,7 @@
   "key": "49zy",
   "name": "🦁┃四九┃资源",
   "ok": false,
-  "ms": 1498,
+  "ms": 806,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2468,7 +2468,7 @@
   "key": "feisu",
   "name": "🛰️飞速┃采集",
   "ok": false,
-  "ms": 1999,
+  "ms": 1682,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -2477,7 +2477,7 @@
   "key": "奇虎资源",
   "name": "🐯┃奇虎┃采集",
   "ok": false,
-  "ms": 1257,
+  "ms": 728,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2485,7 +2485,7 @@
   "key": "可可资源",
   "name": "⛱┃可可┃采集",
   "ok": false,
-  "ms": 1102,
+  "ms": 522,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2493,7 +2493,7 @@
   "key": "虎牙",
   "name": "🐯虎牙采集",
   "ok": true,
-  "ms": 1401,
+  "ms": 581,
   "hits": 8,
   "status": 200,
   "reason": ""
@@ -2502,7 +2502,7 @@
   "key": "火狐",
   "name": "🦊火狐采集",
   "ok": true,
-  "ms": 1361,
+  "ms": 706,
   "hits": 8,
   "status": 200,
   "reason": ""
@@ -2511,7 +2511,7 @@
   "key": "暴风采集",
   "name": "🌪️暴风影音",
   "ok": true,
-  "ms": 1581,
+  "ms": 918,
   "hits": 20,
   "status": 200,
   "reason": ""
@@ -2520,7 +2520,7 @@
   "key": "百度",
   "name": "🎏百度┃采集",
   "ok": true,
-  "ms": 1996,
+  "ms": 1416,
   "hits": 2,
   "status": 200,
   "reason": ""
@@ -2641,9 +2641,9 @@
   "key": "MV_vod",
   "name": "🎶明星┃MV",
   "ok": false,
-  "ms": 2210,
+  "ms": 613,
   "hits": 0,
-  "status": 401,
+  "status": 200,
   "reason": ""
  },
  {
@@ -2746,7 +2746,7 @@
   "key": "XBPQ_葡萄",
   "name": "🎦┃短剧┃葡萄",
   "ok": false,
-  "ms": 813,
+  "ms": 656,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2754,7 +2754,7 @@
   "key": "csp_XBPQ_aoaotv",
   "name": "🎦┃短剧┃嗷嗷",
   "ok": false,
-  "ms": 734,
+  "ms": 310,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -2970,9 +2970,9 @@
   "key": "laoliubei_MV_vod",
   "name": "🎹┃MTV┃合集",
   "ok": false,
-  "ms": 1039,
+  "ms": 948,
   "hits": 0,
-  "status": 200,
+  "status": 401,
   "reason": ""
  },
  {
@@ -3035,9 +3035,9 @@
   "key": "csp_AList",
   "name": "小雅｜云盘",
   "ok": false,
-  "ms": 1481,
+  "ms": 398,
   "hits": 0,
-  "status": 404,
+  "status": 201,
   "reason": ""
  },
  {
@@ -3068,7 +3068,7 @@
   "key": "应用商店",
   "name": "应用商店",
   "ok": false,
-  "ms": 1898,
+  "ms": 1039,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3085,7 +3085,7 @@
   "key": "dbokutv_key",
   "name": "🐼｜独播库",
   "ok": false,
-  "ms": 883,
+  "ms": 424,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3094,7 +3094,7 @@
   "key": "电影天堂",
   "name": "影视 | 电影天堂",
   "ok": true,
-  "ms": 976,
+  "ms": 610,
   "hits": 7,
   "status": 200,
   "reason": ""
@@ -3103,7 +3103,7 @@
   "key": "天涯采集",
   "name": "影视 | 天涯",
   "ok": false,
-  "ms": 994,
+  "ms": 598,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3112,7 +3112,7 @@
   "key": "量子",
   "name": "影视 | 量子[直连]",
   "ok": true,
-  "ms": 2074,
+  "ms": 2089,
   "hits": 20,
   "status": 200,
   "reason": ""
@@ -3120,17 +3120,17 @@
  {
   "key": "非凡",
   "name": "影视 | 非凡[直连]",
-  "ok": false,
-  "ms": 2464,
-  "hits": 0,
-  "status": 403,
+  "ok": true,
+  "ms": 607,
+  "hits": 8,
+  "status": 200,
   "reason": ""
  },
  {
   "key": "索尼",
   "name": "影视 | 索尼[直连]",
   "ok": false,
-  "ms": 197,
+  "ms": 177,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3139,7 +3139,7 @@
   "key": "极速资源",
   "name": "影视 | 极速[直连]",
   "ok": true,
-  "ms": 1228,
+  "ms": 638,
   "hits": 8,
   "status": 200,
   "reason": ""
@@ -3148,7 +3148,7 @@
   "key": "建安采集",
   "name": "影视 | 建安",
   "ok": true,
-  "ms": 946,
+  "ms": 4078,
   "hits": 20,
   "status": 200,
   "reason": ""
@@ -3157,7 +3157,7 @@
   "key": "率率",
   "name": "影视 | 率率[直连]",
   "ok": false,
-  "ms": 1054,
+  "ms": 382,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3166,7 +3166,7 @@
   "key": "xiaoma_百度",
   "name": "百度",
   "ok": true,
-  "ms": 1924,
+  "ms": 1245,
   "hits": 2,
   "status": 200,
   "reason": ""
@@ -3175,7 +3175,7 @@
   "key": "暴風",
   "name": "影视 | 暴風[直连]",
   "ok": true,
-  "ms": 1678,
+  "ms": 814,
   "hits": 20,
   "status": 200,
   "reason": ""
@@ -3184,15 +3184,16 @@
   "key": "AQY",
   "name": "爱奇艺",
   "ok": false,
-  "ms": 1152,
+  "ms": 2118,
   "hits": 0,
-  "reason": "fetch failed"
+  "status": 200,
+  "reason": ""
  },
  {
   "key": "YK",
   "name": "优酷视频",
   "ok": false,
-  "ms": 1837,
+  "ms": 2243,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3201,7 +3202,7 @@
   "key": "TX",
   "name": "腾讯视频",
   "ok": false,
-  "ms": 1799,
+  "ms": 1772,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3210,7 +3211,7 @@
   "key": "MG",
   "name": "芒果TV",
   "ok": false,
-  "ms": 1602,
+  "ms": 2323,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3235,7 +3236,7 @@
   "key": "xiaoma_电影天堂",
   "name": "️天堂┃采集",
   "ok": true,
-  "ms": 813,
+  "ms": 226,
   "hits": 7,
   "status": 200,
   "reason": ""
@@ -3244,7 +3245,7 @@
   "key": "xiaoma_dr_兔小贝",
   "name": "📚儿童┃启蒙",
   "ok": false,
-  "ms": 1154,
+  "ms": 396,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3253,7 +3254,7 @@
   "key": "xiaoma_少儿教育",
   "name": "📚少儿┃教育",
   "ok": false,
-  "ms": 1261,
+  "ms": 710,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3262,7 +3263,7 @@
   "key": "xiaoma_小学课堂",
   "name": "📚小学┃课堂",
   "ok": false,
-  "ms": 1262,
+  "ms": 1485,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3271,7 +3272,7 @@
   "key": "xiaoma_初中课堂",
   "name": "📚初中┃课堂",
   "ok": false,
-  "ms": 1112,
+  "ms": 725,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3280,7 +3281,7 @@
   "key": "xiaoma_高中教育",
   "name": "📚高中┃课堂",
   "ok": false,
-  "ms": 1228,
+  "ms": 2002,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3329,7 +3330,7 @@
   "key": "xiaoma_新6V",
   "name": "🧲新6V┃磁力",
   "ok": false,
-  "ms": 603,
+  "ms": 629,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3458,7 +3459,7 @@
   "key": "xiaoma_量子资源",
   "name": "量子资源(切)",
   "ok": true,
-  "ms": 1511,
+  "ms": 1174,
   "hits": 20,
   "status": 200,
   "reason": ""
@@ -3467,7 +3468,7 @@
   "key": "红牛资源",
   "name": "红牛资源(切)",
   "ok": true,
-  "ms": 574,
+  "ms": 687,
   "hits": 8,
   "status": 200,
   "reason": ""
@@ -3476,7 +3477,7 @@
   "key": "闪电资源",
   "name": "闪电资源(切)",
   "ok": false,
-  "ms": 630,
+  "ms": 624,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3485,7 +3486,7 @@
   "key": "光速资源",
   "name": "光速资源(切)",
   "ok": true,
-  "ms": 607,
+  "ms": 674,
   "hits": 8,
   "status": 200,
   "reason": ""
@@ -3494,7 +3495,7 @@
   "key": "新浪资源",
   "name": "新浪资源(切)",
   "ok": true,
-  "ms": 774,
+  "ms": 844,
   "hits": 8,
   "status": 200,
   "reason": ""
@@ -3503,7 +3504,7 @@
   "key": "秒看",
   "name": "秒看",
   "ok": false,
-  "ms": 710,
+  "ms": 4467,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3511,7 +3512,7 @@
   "key": "还行",
   "name": "还行",
   "ok": false,
-  "ms": 8000,
+  "ms": 8001,
   "hits": 0,
   "reason": "timeout"
  },
@@ -3535,7 +3536,7 @@
   "key": "xiaoma_MTV",
   "name": "🎶明星┃MV",
   "ok": false,
-  "ms": 951,
+  "ms": 914,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3544,7 +3545,7 @@
   "key": "xiaoma_Biliych",
   "name": "🅱哔哔演唱会┃弹幕",
   "ok": false,
-  "ms": 910,
+  "ms": 668,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3553,7 +3554,7 @@
   "key": "xiaoma_Bili",
   "name": "🅱哔哔合集┃弹幕",
   "ok": false,
-  "ms": 233,
+  "ms": 1069,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3586,9 +3587,9 @@
   "key": "豆瓣1",
   "name": "📢公告停更",
   "ok": false,
-  "ms": 584,
+  "ms": 7999,
   "hits": 0,
-  "reason": "fetch failed"
+  "reason": "timeout"
  },
  {
   "key": "ouge_config",
@@ -3610,7 +3611,7 @@
   "key": "csp_wogg1",
   "name": "🐲接口失效",
   "ok": false,
-  "ms": 549,
+  "ms": 417,
   "hits": 0,
   "status": 520,
   "reason": ""
@@ -3619,7 +3620,7 @@
   "key": "csp_woog2",
   "name": "🐲关注公众号",
   "ok": false,
-  "ms": 1265,
+  "ms": 3997,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3628,7 +3629,7 @@
   "key": "夸快3",
   "name": "❤装歌APP",
   "ok": false,
-  "ms": 1257,
+  "ms": 3998,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3637,7 +3638,7 @@
   "key": "夸快2",
   "name": "❤重新领取",
   "ok": false,
-  "ms": 1032,
+  "ms": 415,
   "hits": 0,
   "status": 520,
   "reason": ""
@@ -3654,15 +3655,15 @@
   "key": "ouge_应用商店",
   "name": "🛒本地包更新",
   "ok": false,
-  "ms": 1443,
+  "ms": 8001,
   "hits": 0,
-  "reason": "fetch failed"
+  "reason": "timeout"
  },
  {
   "key": "py_douban",
   "name": "📢接口软件永远免费",
   "ok": false,
-  "ms": 3392,
+  "ms": 1476,
   "hits": 0,
   "status": 404,
   "reason": ""
@@ -3677,16 +3678,16 @@
  },
  {
   "key": "drpy_js_豆瓣",
-  "name": "🔥聚玩盒子4K",
+  "name": "🔥聚玩盒子4K-源失效多，建议官网换新",
   "ok": false,
-  "ms": 1895,
+  "ms": 674,
   "hits": 0,
   "status": 200,
   "reason": ""
  },
  {
   "key": "4k_豆瓣",
-  "name": "🔥公众号：聚玩盒",
+  "name": "🔥官网：juwanhezi.com",
   "ok": false,
   "ms": 0,
   "hits": 0,
@@ -3696,7 +3697,7 @@
   "key": "小胡",
   "name": "🔥┃小胡┃4K",
   "ok": false,
-  "ms": 1345,
+  "ms": 178,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3720,7 +3721,7 @@
   "key": "csp_SixV",
   "name": "💕┃磁力┃4K",
   "ok": false,
-  "ms": 1595,
+  "ms": 349,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3729,7 +3730,7 @@
   "key": "七新",
   "name": "👼┃七新┃2K",
   "ok": false,
-  "ms": 1336,
+  "ms": 149,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3753,7 +3754,7 @@
   "key": " 在线┃直播2",
   "name": "📺┃网红┃直播",
   "ok": false,
-  "ms": 1989,
+  "ms": 441,
   "hits": 0,
   "status": 404,
   "reason": ""
@@ -3762,7 +3763,7 @@
   "key": "4k_cctv",
   "name": "📺┃央视┃大全",
   "ok": false,
-  "ms": 3071,
+  "ms": 43,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3770,7 +3771,7 @@
   "key": "4k_py_cctv_少儿",
   "name": "📺┃央视┃少儿",
   "ok": false,
-  "ms": 3281,
+  "ms": 22,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3778,7 +3779,7 @@
   "key": "4k_央视经典",
   "name": "📺┃央视┃经典",
   "ok": false,
-  "ms": 3278,
+  "ms": 3,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3786,7 +3787,7 @@
   "key": "drpy_js_360影视",
   "name": "🧡┃360┃官源",
   "ok": false,
-  "ms": 3699,
+  "ms": 382,
   "hits": 0,
   "status": 404,
   "reason": ""
@@ -3795,7 +3796,7 @@
   "key": "初恋资源",
   "name": "🧡┃初恋┃官源",
   "ok": false,
-  "ms": 4006,
+  "ms": 424,
   "hits": 0,
   "status": 429,
   "reason": ""
@@ -3820,7 +3821,7 @@
   "key": "fok",
   "name": "🌙┃夸克┃影视",
   "ok": false,
-  "ms": 4019,
+  "ms": 495,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3828,7 +3829,7 @@
   "key": "耐看",
   "name": "🕶┃耐看┃影视",
   "ok": false,
-  "ms": 4074,
+  "ms": 242,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3860,7 +3861,7 @@
   "key": "csp_Nmys",
   "name": "🌾┃农民┃直连",
   "ok": false,
-  "ms": 4406,
+  "ms": 315,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3869,7 +3870,7 @@
   "key": "4k_荐片",
   "name": "🧲┃荐片┃磁力",
   "ok": false,
-  "ms": 4065,
+  "ms": 221,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3885,7 +3886,7 @@
   "key": "奈飞中文",
   "name": "🎗┃奈飞┃秒播",
   "ok": false,
-  "ms": 4363,
+  "ms": 161,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3901,7 +3902,7 @@
   "key": "熊掌",
   "name": "🐻┃熊掌┃高清",
   "ok": false,
-  "ms": 4283,
+  "ms": 161,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3909,7 +3910,7 @@
   "key": "ikunzy",
   "name": "🐓┃爱坤┃资源",
   "ok": false,
-  "ms": 4137,
+  "ms": 302,
   "hits": 0,
   "status": 404,
   "reason": ""
@@ -3918,7 +3919,7 @@
   "key": "天天",
   "name": "💡┃天天┃影视",
   "ok": false,
-  "ms": 4134,
+  "ms": 224,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3926,7 +3927,7 @@
   "key": "4k_Bili",
   "name": "🅱┃哔哔┃合集",
   "ok": false,
-  "ms": 4627,
+  "ms": 754,
   "hits": 0,
   "status": 404,
   "reason": ""
@@ -3935,7 +3936,7 @@
   "key": "赛文",
   "name": "🍩┃赛文┃资源",
   "ok": false,
-  "ms": 4445,
+  "ms": 453,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3943,7 +3944,7 @@
   "key": "豪华资源",
   "name": "🎥┃豪华┃资源",
   "ok": true,
-  "ms": 268,
+  "ms": 233,
   "hits": 8,
   "status": 200,
   "reason": ""
@@ -3952,7 +3953,7 @@
   "key": "hnzy",
   "name": "🎥┃红牛┃资源",
   "ok": true,
-  "ms": 31,
+  "ms": 28,
   "hits": 8,
   "status": 200,
   "reason": ""
@@ -3970,7 +3971,7 @@
   "key": "lzzy",
   "name": "🎥┃量子┃资源",
   "ok": true,
-  "ms": 331,
+  "ms": 328,
   "hits": 20,
   "status": 200,
   "reason": ""
@@ -3979,7 +3980,7 @@
   "key": "snzy",
   "name": "🎥┃索尼┃资源",
   "ok": false,
-  "ms": 192,
+  "ms": 160,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -3988,7 +3989,7 @@
   "key": "drpy_js_310直播",
   "name": "⚽310直播",
   "ok": false,
-  "ms": 4114,
+  "ms": 520,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -3996,7 +3997,7 @@
   "key": "4k_MV_vod",
   "name": "⚡┃明星┃MV",
   "ok": false,
-  "ms": 4162,
+  "ms": 12,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -4005,7 +4006,7 @@
   "key": "相声小品",
   "name": "😍┃相声┃小品",
   "ok": false,
-  "ms": 4027,
+  "ms": 377,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -4013,7 +4014,7 @@
   "key": "戏 曲",
   "name": "👵┃老年┃戏曲",
   "ok": false,
-  "ms": 4031,
+  "ms": 373,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -4021,7 +4022,7 @@
   "key": "短剧one",
   "name": "🥰┃短剧┃视频",
   "ok": false,
-  "ms": 4223,
+  "ms": 493,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -4029,7 +4030,7 @@
   "key": "种子短剧",
   "name": "💮┃短剧┃视频",
   "ok": false,
-  "ms": 5849,
+  "ms": 1217,
   "hits": 0,
   "status": 200,
   "reason": ""
@@ -4038,7 +4039,7 @@
   "key": "csp_WoGG",
   "name": "👽┃玩偶┃4K①",
   "ok": false,
-  "ms": 1,
+  "ms": 0,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -4046,7 +4047,7 @@
   "key": "玩我哥哥",
   "name": "测┃玩我┃哥哥",
   "ok": false,
-  "ms": 2628,
+  "ms": 464,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -4054,7 +4055,7 @@
   "key": "玩偶哥哥",
   "name": "测┃玩偶┃哥哥",
   "ok": false,
-  "ms": 4279,
+  "ms": 431,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -4062,7 +4063,7 @@
   "key": "玩偶运输车",
   "name": "测┃玩偶┃运输",
   "ok": false,
-  "ms": 4279,
+  "ms": 424,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -4094,7 +4095,7 @@
   "key": "4k_七夜",
   "name": "😾┃七夜┃搜索",
   "ok": false,
-  "ms": 1,
+  "ms": 0,
   "hits": 0,
   "reason": "fetch failed"
  },
@@ -4110,12 +4111,12 @@
   "key": "4k_push_agent",
   "name": "📽推送",
   "ok": false,
-  "ms": 0,
+  "ms": 1,
   "hits": 0,
   "reason": "fetch failed"
  },
  {
-  "key": "csp_DouDou",
+  "key": "xiaohezi_豆瓣",
   "name": "🔍聚玩盒子-本接口免费-🈲贩卖",
   "ok": false,
   "ms": 0,
@@ -4123,446 +4124,1013 @@
   "reason": "no-http-api"
  },
  {
-  "key": "csp_Czsapp",
-  "name": "🏭厂长",
+  "key": "xiaohezi_drpy_js_310直播",
+  "name": "🏀┃体育┃直播",
   "ok": false,
-  "ms": 6106,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "csp_YQKan",
-  "name": "🌎一起看",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "csp_NanGua",
-  "name": "🎃南瓜",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "酷看",
-  "name": "💡酷看",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "xiaohezi_率率",
-  "name": "🌸率率",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "xiaohezi_萌米",
-  "name": "👀萌米",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "星奇",
-  "name": "💥星奇",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "csp_Jianpian",
-  "name": "🧲荐片",
-  "ok": false,
-  "ms": 4415,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "csp_DiDuan",
-  "name": "📺低端",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "csp_Auete",
-  "name": "🐼奥特",
-  "ok": false,
-  "ms": 3768,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "csp_MLYS",
-  "name": "🐴毛驴",
-  "ok": false,
-  "ms": 3920,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "csp_Xinsj",
-  "name": "✨新视觉",
-  "ok": false,
-  "ms": 3492,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "csp_Bttwoo",
-  "name": "✌比特",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "csp_Lib",
-  "name": "🔷LibVio",
-  "ok": false,
-  "ms": 4371,
-  "hits": 0,
-  "status": 403,
-  "reason": ""
- },
- {
-  "key": "csp_Kuaikan",
-  "name": "👀快看",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "csp_Kunyu77",
-  "name": "👒酷云七七",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "360",
-  "name": "💘360",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "xiaohezi_csp_SixV",
-  "name": "🧲新6V",
-  "ok": false,
-  "ms": 5807,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "xiaohezi_csp_Anime1",
-  "name": "🌸动漫",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "xiaohezi_csp_Dm84",
-  "name": "🚌动漫巴士",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "Ying",
-  "name": "🌸樱花动漫",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "xiaohezi_csp_Ysj",
-  "name": "📮异世界",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "csp_Duanju",
-  "name": "🎭短剧",
-  "ok": false,
-  "ms": 3354,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "xiaohezi_csp_Yj1211",
-  "name": "📽️在线直播",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "csp_Kanqiu",
-  "name": "⚽88看球",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "xiaohezi_Aid",
-  "name": "🚑急救教学",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "xiaohezi_csp_WoGG",
-  "name": "👽玩偶哥哥",
-  "ok": false,
-  "ms": 1,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "xiaohezi_YiSo",
-  "name": "🆎易搜",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "xiaohezi_PanSou",
-  "name": "📀盘搜",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "xiaohezi_UpYun",
-  "name": "☁️UP云搜",
-  "ok": false,
-  "ms": 1,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "xiaohezi_PanSearch",
-  "name": "🙀盘搜索",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "Dovx",
-  "name": "😾七夜",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "xiaohezi_Zhaozy",
-  "name": "🦊找资源",
-  "ok": false,
-  "ms": 1,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "xiaohezi_push_agent",
-  "name": "🍭推送",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "xiaohezi_csp_Nbys",
-  "name": "👑泥巴(墙外)",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "xiaohezi_csp_trj",
-  "name": "🛫唐人街(墙外)",
-  "ok": false,
-  "ms": 0,
-  "hits": 0,
-  "reason": "no-http-api"
- },
- {
-  "key": "农民",
-  "name": "🥝农民",
-  "ok": false,
-  "ms": 3421,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "骚火",
-  "name": "💢骚火",
-  "ok": false,
-  "ms": 4337,
-  "hits": 0,
-  "status": 522,
-  "reason": ""
- },
- {
-  "key": "xiaohezi_奇优",
-  "name": "️💢奇优",
-  "ok": false,
-  "ms": 3264,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "云播",
-  "name": "💢云播",
-  "ok": false,
-  "ms": 3484,
-  "hits": 0,
-  "reason": "fetch failed"
- },
- {
-  "key": "drpy_js_虎牙直播",
-  "name": "🐯虎牙直播",
-  "ok": false,
-  "ms": 2984,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "drpy_js_斗鱼直播",
-  "name": "🐠斗鱼直播",
-  "ok": false,
-  "ms": 3074,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "drpy_js_有声小说吧",
-  "name": "有声小说吧",
-  "ok": false,
-  "ms": 3064,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "drpy_js_JRKAN直播",
-  "name": "JRKAN直播",
-  "ok": false,
-  "ms": 3071,
-  "hits": 0,
-  "status": 200,
-  "reason": ""
- },
- {
-  "key": "xiaohezi_短视频",
-  "name": "☘️短视频",
-  "ok": false,
-  "ms": 3128,
+  "ms": 312,
   "hits": 0,
   "status": 404,
   "reason": ""
  },
  {
-  "key": "酷奇MV",
-  "name": "🎸酷奇MV",
+  "key": "xiaohezi_荐片",
+  "name": "🎬┃荐片┃影视 磁力",
+  "ok": false,
+  "ms": 593,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "P123",
+  "name": "123🔹盘4k",
+  "ok": false,
+  "ms": 8001,
+  "hits": 0,
+  "reason": "timeout"
+ },
+ {
+  "key": "至臻",
+  "name": "至臻🔹盘4k",
+  "ok": false,
+  "ms": 659,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "多多",
+  "name": "多多🔹盘4k",
+  "ok": false,
+  "ms": 1159,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "ou多",
+  "name": "讴歌🔹盘4k",
+  "ok": false,
+  "ms": 70,
+  "hits": 0,
+  "status": 520,
+  "reason": ""
+ },
+ {
+  "key": "二小",
+  "name": "二小🔹盘4k",
+  "ok": false,
+  "ms": 739,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "网盘虎斑",
+  "name": "虎斑🔹盘4k",
+  "ok": false,
+  "ms": 1,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "傻样",
+  "name": "傻样🔹盘4k",
+  "ok": false,
+  "ms": 7999,
+  "hits": 0,
+  "reason": "timeout"
+ },
+ {
+  "key": "xiaohezi_csp_Gz360",
+  "name": "🍉瓜子｜影视",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "咕噜1080p.py",
+  "name": "咕噜1080",
+  "ok": false,
+  "ms": 332,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "九合一版",
+  "name": "九合一版.py",
+  "ok": false,
+  "ms": 156,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "各种豆采集.py",
+  "name": "各种豆采集",
+  "ok": false,
+  "ms": 329,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "初见影视.py",
+  "name": "初见影视.py",
+  "ok": false,
+  "ms": 362,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "指南",
+  "name": "指南｜免扫JX",
+  "ok": false,
+  "ms": 8001,
+  "hits": 0,
+  "reason": "timeout"
+ },
+ {
+  "key": "雪狐",
+  "name": "雪狐影视",
+  "ok": false,
+  "ms": 2767,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "4k-av",
+  "name": "💓‍4k-av",
+  "ok": false,
+  "ms": 331,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "globaltrack",
+  "name": "Ⓜ️全球丨影视榜单",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "xiaohezi_配置中心",
+  "name": "配置 • 中心",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "xiaohezi_本地",
+  "name": "本地 • 视频",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "预告",
+  "name": "新片 • 预告",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "热播影视",
+  "name": "热播 • APP",
+  "ok": false,
+  "ms": 1182,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "一起影视",
+  "name": "一起 • APP",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "爱看",
+  "name": "爱看 • APP",
+  "ok": false,
+  "ms": 2395,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "xiaohezi_咕噜",
+  "name": "咕噜 • APP",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "布布",
+  "name": "布布 • APP",
+  "ok": false,
+  "ms": 759,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "马猴影视",
+  "name": "马猴 • APP",
+  "ok": false,
+  "ms": 111,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "xiaohezi_韩圈",
+  "name": "韩圈 • APP",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "剧圈99",
+  "name": "剧圈 • APP",
+  "ok": false,
+  "ms": 323,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "半日99",
+  "name": "半日 • APP",
+  "ok": false,
+  "ms": 381,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "天堂",
+  "name": "天堂 • APP",
+  "ok": false,
+  "ms": 1060,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "橘汁",
+  "name": "橘汁 • APP",
+  "ok": false,
+  "ms": 1027,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "华谊",
+  "name": "华谊 • APP",
+  "ok": false,
+  "ms": 1021,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "xiaohezi_苹果",
+  "name": "苹果 • APP",
+  "ok": false,
+  "ms": 893,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "蓝鹰",
+  "name": "蓝鹰 • APP",
+  "ok": false,
+  "ms": 419,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "蓝鸟",
+  "name": "蓝鸟 • APP",
+  "ok": false,
+  "ms": 156,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "世界",
+  "name": "世界 • APP",
+  "ok": false,
+  "ms": 878,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "魔方",
+  "name": "魔方 • APP",
+  "ok": false,
+  "ms": 1035,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "王子",
+  "name": "王子 • APP",
+  "ok": false,
+  "ms": 555,
+  "hits": 0,
+  "status": 200,
+  "reason": ""
+ },
+ {
+  "key": "茉莉",
+  "name": "茉莉 • APP",
+  "ok": false,
+  "ms": 159,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "哔哩合集",
+  "name": "哔哩 • 合集",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "哔哩视频",
+  "name": "哔哩 • 视频",
+  "ok": false,
+  "ms": 1,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "三六零",
+  "name": "三六零 • 视频",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "xiaohezi_玩偶",
+  "name": "玩偶 • 4K",
+  "ok": false,
+  "ms": 849,
+  "hits": 0,
+  "status": 403,
+  "reason": ""
+ },
+ {
+  "key": "快映",
+  "name": "快映 • 4K",
+  "ok": false,
+  "ms": 7999,
+  "hits": 0,
+  "reason": "timeout"
+ },
+ {
+  "key": "木偶",
+  "name": "木偶 • 4K",
   "ok": false,
   "ms": 8000,
   "hits": 0,
   "reason": "timeout"
  },
  {
-  "key": "xiaohezi_csp_Bili",
-  "name": "🅱️哔哩哔哩",
+  "key": "闪电",
+  "name": "闪电 • 4K",
   "ok": false,
-  "ms": 3162,
+  "ms": 284,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "xiaohezi_多多",
+  "name": "多多 • 4K",
+  "ok": false,
+  "ms": 937,
   "hits": 0,
   "status": 200,
   "reason": ""
  },
  {
-  "key": "xiaohezi_相声小品",
-  "name": "🅱️相声小品",
+  "key": "八零",
+  "name": "八零 • 4K",
   "ok": false,
-  "ms": 2828,
+  "ms": 78,
+  "hits": 0,
+  "status": 520,
+  "reason": ""
+ },
+ {
+  "key": "虎斑",
+  "name": "虎斑 • 4K",
+  "ok": false,
+  "ms": 8001,
+  "hits": 0,
+  "reason": "timeout"
+ },
+ {
+  "key": "xiaohezi_花卷",
+  "name": "花卷 • 4K",
+  "ok": false,
+  "ms": 799,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "种子",
+  "name": "种子 • 4K",
+  "ok": false,
+  "ms": 560,
+  "hits": 0,
+  "status": 403,
+  "reason": ""
+ },
+ {
+  "key": "123",
+  "name": "123 • 4K",
+  "ok": false,
+  "ms": 1025,
   "hits": 0,
   "status": 200,
   "reason": ""
  },
  {
-  "key": "戏曲",
-  "name": "🅱️戏曲",
+  "key": "xiaohezi_指南",
+  "name": "指南 • 4K",
   "ok": false,
-  "ms": 1794,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "爱盼",
+  "name": "爱盼 • 4K",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "移动",
+  "name": "移动 • 4K",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "人人",
+  "name": "人人 • 4K",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "即刻",
+  "name": "即刻 • 4K",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "双星",
+  "name": "双星 • 4K",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "七猫短剧",
+  "name": "七猫 • 短剧",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "河马短剧",
+  "name": "河马 • 短剧",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "围观短剧",
+  "name": "围观 • 短剧",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "好看短剧",
+  "name": "好看 • 短剧",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "星芽短剧",
+  "name": "星芽 • 短剧",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "果果短剧",
+  "name": "果果 • 短剧",
+  "ok": false,
+  "ms": 870,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "飞娱影视",
+  "name": "飞娱 • 影视",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "独播影视",
+  "name": "独播 • 影视",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "厂长影视",
+  "name": "厂长 • 影视",
+  "ok": false,
+  "ms": 993,
   "hits": 0,
   "status": 200,
   "reason": ""
  },
  {
-  "key": "少儿",
-  "name": "🅱️少儿",
+  "key": "金牌影视",
+  "name": "金牌 • 影视",
   "ok": false,
-  "ms": 1549,
+  "ms": 314,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "骚火影视",
+  "name": "骚火 • 影视",
+  "ok": false,
+  "ms": 423,
+  "hits": 0,
+  "status": 522,
+  "reason": ""
+ },
+ {
+  "key": "枫叶影视",
+  "name": "枫叶 • 影视",
+  "ok": false,
+  "ms": 237,
+  "hits": 0,
+  "status": 403,
+  "reason": ""
+ },
+ {
+  "key": "爱看机器人",
+  "name": "爱看 • 影视",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "面包影视",
+  "name": "面包 • 影视",
+  "ok": false,
+  "ms": 95,
+  "hits": 0,
+  "status": 403,
+  "reason": ""
+ },
+ {
+  "key": "永乐影视",
+  "name": "永乐 • 影视",
+  "ok": false,
+  "ms": 4889,
+  "hits": 0,
+  "status": 523,
+  "reason": ""
+ },
+ {
+  "key": "1905",
+  "name": "1905 • 影视",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "番社动漫",
+  "name": "番社 • 动漫",
+  "ok": false,
+  "ms": 380,
   "hits": 0,
   "status": 200,
   "reason": ""
  },
  {
-  "key": "小学",
-  "name": "🅱️小学",
+  "key": "双星99",
+  "name": "双星 • 动漫",
   "ok": false,
-  "ms": 1641,
+  "ms": 357,
   "hits": 0,
   "status": 200,
   "reason": ""
  },
  {
-  "key": "初中",
-  "name": "🅱️初中",
+  "key": "咕咕动漫",
+  "name": "咕咕 • 动漫",
   "ok": false,
-  "ms": 1560,
+  "ms": 574,
   "hits": 0,
   "status": 200,
   "reason": ""
  },
  {
-  "key": "高中",
-  "name": "🅱️高中",
+  "key": "巴士动漫",
+  "name": "巴士 • 动漫",
   "ok": false,
-  "ms": 1546,
+  "ms": 95,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "New6v",
+  "name": "New6V • 磁力",
+  "ok": false,
+  "ms": 1264,
   "hits": 0,
   "status": 200,
   "reason": ""
+ },
+ {
+  "key": "美剧迷",
+  "name": "美剧迷 • 磁力",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "迅雷吧",
+  "name": "迅雷吧 • 磁力",
+  "ok": false,
+  "ms": 8000,
+  "hits": 0,
+  "reason": "timeout"
+ },
+ {
+  "key": "阿里云盘",
+  "name": "阿里 • 云盘",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "夸克网盘",
+  "name": "夸克 • 网盘",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "UC网盘",
+  "name": "UC • 网盘",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "百度网盘",
+  "name": "百度 • 网盘",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "迅雷云盘",
+  "name": "迅雷 • 云盘",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "光鸭云盘",
+  "name": "光鸭 • 云盘",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "天翼云盘",
+  "name": "天翼 • 云盘",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "123云盘",
+  "name": "123 • 云盘",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "觅盘",
+  "name": "觅盘 • 搜索",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "盘搜",
+  "name": "盘搜 • 搜索",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "百酷",
+  "name": "百酷 • 搜索",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "酷乐",
+  "name": "酷乐 • 搜索",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "鬼鬼",
+  "name": "鬼鬼 • 搜索",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "趣盘",
+  "name": "趣盘 • 搜索",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "88看球",
+  "name": "88 • 看球",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "飞球体育",
+  "name": "飞球 • 体育",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "瓜子体育",
+  "name": "瓜子 • 体育",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "咖啡体育",
+  "name": "咖啡 • 体育",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "呦呦DJ",
+  "name": "呦呦 • DJ",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "蜻蜓FM",
+  "name": "蜻蜓 • FM",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "世界听书",
+  "name": "世界 • 听书",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "堇夏听书",
+  "name": "堇夏 • 听书",
+  "ok": false,
+  "ms": 1035,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "博看听书",
+  "name": "博看 • 听书",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "戏曲多多",
+  "name": "戏曲 • 多多",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "童趣",
+  "name": "童趣 • 儿童",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "兔小贝",
+  "name": "兔小贝 • 儿童",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "贝乐虎",
+  "name": "贝乐虎 • 儿童",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "哔哩哔哩音乐",
+  "name": "哔哩 • 音乐",
+  "ok": false,
+  "ms": 1,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "哔哩哔哩听书",
+  "name": "哔哩 • 听书",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "哔哩哔哩相声",
+  "name": "哔哩 • 相声",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "哔哩哔哩小品",
+  "name": "哔哩 • 小品",
+  "ok": false,
+  "ms": 1,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "哔哩哔哩戏曲",
+  "name": "哔哩 • 戏曲",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "fetch failed"
+ },
+ {
+  "key": "xiaohezi_少儿教育",
+  "name": "少儿 • 教育",
+  "ok": false,
+  "ms": 155,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "xiaohezi_小学课堂",
+  "name": "小学 • 课堂",
+  "ok": false,
+  "ms": 177,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "xiaohezi_初中课堂",
+  "name": "初中 • 课堂",
+  "ok": false,
+  "ms": 164,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "高中课堂",
+  "name": "高中 • 课堂",
+  "ok": false,
+  "ms": 180,
+  "hits": 0,
+  "status": 404,
+  "reason": ""
+ },
+ {
+  "key": "急救教学",
+  "name": "急救 • 教学",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "养生堂",
+  "name": "养生 • 知识",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
+ },
+ {
+  "key": "xiaohezi_push_agent",
+  "name": "手机 • 推送",
+  "ok": false,
+  "ms": 0,
+  "hits": 0,
+  "reason": "no-http-api"
  }
 ]
